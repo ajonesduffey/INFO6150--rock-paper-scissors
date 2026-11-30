@@ -1,0 +1,64 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+header {
+    display: grid;
+    background-color: black;
+    color:white;
+    font-family: sans-serif;
+    padding: 1rem;
+    text-align: center;
+}
+#game {
+    display: grid;
+    grid-template-rows: auto 1fr auto; 
+    min-height: 100vh;
+    gap: 1rem;
+}
+.game-main {
+    display: flex;
+    justify-content: center; 
+    align-items: center;    
+}
+.game-controls {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 1rem;
+}
+button {
+    font-family: sans-serif;
+    font-size: 1.25rem;
+    padding: 0.75rem 1.5rem;
+    min-width: 7rem;
+    background-color: white;
+    color: #000000;
+    border: 2px solid black;
+    border-radius: 0.5rem;
+    cursor: pointer;
+}
+button:hover {
+    background-color: black;
+    color: white;
+}
+button:focus-visible {
+    outline: 3px solid royalblue;
+    outline-offset: 3px;
+}
+button:active {
+    transform: scale(0.97);
+}
+footer {
+    align-items: center;
+    background-color: black;
+    color:white;
+    font-family: sans-serif;
+    padding: 1rem;
+}
+@media (max-width: 56.25rem) {
+    header {
+        grid-template-columns: 1fr;
+    }
+}
